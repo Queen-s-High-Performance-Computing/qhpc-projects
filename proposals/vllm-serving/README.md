@@ -39,7 +39,7 @@ Save configuration, commands, and measurements. Report output tokens/second, med
 
 ## Resources and inspiration
 
-- [CAC environment setup sample](../../samples/vllm-setup/README.md): install vLLM with the cluster Python using a Slurm job.
+- [CAC setup and GPU check](../../samples/vllm-setup/README.md): install vLLM from the wheelhouse, then test inference in a Slurm GPU job.
 - Kwon et al. (2023), [*Efficient Memory Management for Large Language Model Serving with PagedAttention*](https://arxiv.org/abs/2309.06180): background reading on KV-block management.
 - [vLLM benchmarks](https://docs.vllm.ai/en/stable/benchmarking/cli/): measurement tools and methodology.
 - [vLLM preemption](https://docs.vllm.ai/en/stable/configuration/optimization/#preemption): interpreting cache-capacity pressure.
